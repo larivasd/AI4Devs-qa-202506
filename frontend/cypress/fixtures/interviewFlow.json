@@ -1,0 +1,24 @@
+{
+  "interviewFlow": {
+    "interviewFlow": {
+      "interviewSteps": [
+        {
+          "id": 1,
+          "name": "Applied",
+          "description": "Candidatos que han aplicado"
+        },
+        {
+          "id": 2,
+          "name": "Interview",
+          "description": "Candidatos en proceso de entrevista"
+        },
+        {
+          "id": 3,
+          "name": "Hired",
+          "description": "Candidatos contratados"
+        }
+      ]
+    },
+    "positionName": "Desarrollador Full Stack"
+  }
+}

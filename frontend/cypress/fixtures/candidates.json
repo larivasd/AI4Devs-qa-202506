@@ -1,0 +1,30 @@
+[
+  {
+    "candidateId": 1,
+    "fullName": "Juan Pérez",
+    "averageScore": 4,
+    "currentInterviewStep": "Applied",
+    "applicationId": 101
+  },
+  {
+    "candidateId": 2,
+    "fullName": "María García",
+    "averageScore": 5,
+    "currentInterviewStep": "Applied",
+    "applicationId": 102
+  },
+  {
+    "candidateId": 3,
+    "fullName": "Carlos López",
+    "averageScore": 3,
+    "currentInterviewStep": "Interview",
+    "applicationId": 103
+  },
+  {
+    "candidateId": 4,
+    "fullName": "Ana Martínez",
+    "averageScore": 5,
+    "currentInterviewStep": "Hired",
+    "applicationId": 104
+  }
+]
